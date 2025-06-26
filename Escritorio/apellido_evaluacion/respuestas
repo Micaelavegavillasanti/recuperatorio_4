@@ -1,0 +1,6 @@
+a)indica la ruta de la carpeta en la que estamos parado
+b)la diferencia es que touch es crear un archivo(el archivo es para ver la informacion que trae ese mismo) y mkdir es crear una carpeta(es para almacenar archivo)
+c)es para resolve actividades o guardar las misma actividades ahi
+d)es para  guardar los cambios realizados en un proyecto o actividad  y podemos poner un mensaje
+e)significa que agregamos el link del repositorio en donde lo vamos a guardar y primero si no utilizamos git remote-v no vamos a saber a que repositorio esta y si no agregamos git remote add origin no lo vamos a enviar al repositorio que querramos mandar
+f)por ejemplo si yo cree una carpeta llamada "evaluacion de practica" y quiero entrar vamos a tardar mucho,para eso por ejemplo ponemos "eva" y usamos el tab y autocompletara la palabra
