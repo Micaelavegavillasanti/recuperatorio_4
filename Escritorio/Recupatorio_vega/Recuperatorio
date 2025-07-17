@@ -1,0 +1,5 @@
+pwd sirve para saber donde estamos parados ,es una ruta ,tree es un arbol lleno de archivos/directorios,ls es para ver todos los archivos/directorios de la computadora,rm -r es para eliminar carpetas vacias 
+Git remote add origin nos sirve para para agregar el link que nos da github cuando hacemos un repositorio si no lo utilizamos no sabra donde lo enviamos 
+Git nos sirve porque es parte de los comandos de la terminal para hacer trabajos que tienen que ser enviados en la pagina de gitbub 
+Los commit nos sirve para que nuestro archivo este dentro de ella osea que se comitee es importante este paso en algunas computadoras si da rojo es  por que aun no reconocio y si esta en verde es que ya esta preparado para subirlo.
+ 
