@@ -1,0 +1,21 @@
+	PASO -1. Asegurate de que tu usuario esta puesto con 
+		git config --global user.name "Usuario de git" 
+		Y tu email con git config --global user.mail "email del usuario"
+
+	PASO 0. Asegurate de que tu repositorio esta puesto con git remote -v
+		Si ya hay otro link.
+		Utiliza git remote remove origin. Y si no hay entonces solo agrega.
+		Luego agrega tu link con git remote add origin "link del repositorio"
+
+	PASO 1. Has un git add "archivo" para agregar tu archivo al staging area.
+
+	PASO 2. Commitea con un git commit -m "mensaje" para dar un mensaje al archivo
+
+	PASO 3. Crea una rama con git branch -m "nombre de la rama" 
+
+	PASO 3. has un git push -u "link del repositorio" para mandar los archivos
+                al repositorio indicado
+	PASO 4. Ingresa tu usuario de git y tu token para poder mandar los archivos.
+		
+		Si todo sale correctamente, saldra el 100% de que todo se subio
+		
