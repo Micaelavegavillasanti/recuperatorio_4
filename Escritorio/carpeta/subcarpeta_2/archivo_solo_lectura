@@ -1,0 +1,3 @@
+pasos para subirlo a git hub: primer paso git config --global user.name nos muestra la ultima persona que se logueo,si añadimos el nuestro se loguea 
+El segundo paso es git config --global user.email poner nuestro Gmail tambien nos muestra quien se logueo por ultima vez despues para eviarlo tenemos que usar git remote -v para ver si hay un repositorio ,git remote remove origin  es para sacar un repositorio  y el ultimo que es para poner nuestro link git remote add origin + link y subir el archivo:git add +nombre del archivo ,git commit -m "" y por ultimo git push lo sube.
+
